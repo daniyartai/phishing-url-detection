@@ -20,12 +20,14 @@ PhishScan KZ — сервис, который по тексту ссылки з�
 |:-:|---|---|
 | 1 | Бизнес-анализ | [`hw1_business_understanding`](hw1_business_understanding/README.md) |
 | 2 | Прототип продукта | [`hw2_prototype`](hw2_prototype/README.md) |
+| 3 | Бенчмаркинг продукта | [`hw3_benchmarking`](hw3_benchmarking/README.md) |
 
 ```text
 phishing-url-detection/
 ├── README.md                     # обзор проекта и навигация
 ├── hw1_business_understanding/   # бизнес-анализ
-└── hw2_prototype/                # прототип продукта
+├── hw2_prototype/                # прототип продукта
+└── hw3_benchmarking/             # бенчмаркинг: таблица конкурентов и презентация
 ```
 
 ## Технологии
